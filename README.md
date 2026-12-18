@@ -17,7 +17,7 @@ This repository contains 30 beginner-level C programs that I have practised whil
 | 05 | [Division of Numbers](division.c) | Divides two numbers and displays the result. |
 | 06 | [Quotient and Remainder](quotient%20and%20remainder.c) | Finds the quotient and remainder of a division. |
 | 07 | [Arithmetic Operations](Arithmetic%20op.c) | Performs addition, subtraction, multiplication and division. |
-| 08 | [Swapping Values](Swapping.c) | Swaps the values of two variables. |
+| 08 | [Swapping Values](valueswapping.c) | Swaps the values of two variables. |
 | 09 | [Swapping Using Third Variable](swapping%20using%20third%20variable.c) | Swaps two values using a temporary variable. |
 | 10 | [Area and Perimeter of Rectangle](perimeter%20and%20area%20of%20rectangle.c) | Calculates the area and perimeter of a rectangle. |
 | 11 | [Simple Interest](simpleinterest.c) | Calculates simple interest using principal, rate and time. |
