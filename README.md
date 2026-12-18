@@ -21,7 +21,7 @@ This repository contains 30 beginner-level C programs that I have practised whil
 | 09 | [Swapping Using Third Variable](swapping%20using%20third%20variable.c) | Swaps two values using a temporary variable. |
 | 10 | [Area and Perimeter of Rectangle](perimeter%20and%20area%20of%20rectangle.c) | Calculates the area and perimeter of a rectangle. |
 | 11 | [Simple Interest](simpleintrest.c) | Calculates simple interest using principal, rate and time. |
-| 12 | [Compound Interest](compound%20interest.c) | Calculates compound interest. |
+| 12 | [Compound Interest](compound%20intrest.c) | Calculates compound interest. |
 | 13 | [Celsius to Fahrenheit](celsius%20to%20fahrenheit.c) | Converts Celsius temperature into Fahrenheit. |
 | 14 | [Fahrenheit to Celsius](farhenheit%20to%20celsius.c) | Converts Fahrenheit temperature into Celsius. |
 | 15 | [Days into Years, Months and Days](days%20to%20week,months,years.c) | Converts a given number of days into years, months and remaining days. |
