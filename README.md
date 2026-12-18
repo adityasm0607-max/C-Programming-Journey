@@ -32,7 +32,7 @@ This repository contains 30 beginner-level C programs that I have practised whil
 | 20 | [Integer to Float – Implicit Conversion](int%20to%20float%202nd%20method.c) | Demonstrates implicit type conversion from integer to float. |
 | 21 | [Finding Last Digit](finding%20last%20digit.c) | Extracts the last digit of a given number. |
 | 22 | [Positive, Negative or Zero](positive%20negative%20zero.c) | Checks whether a number is positive, negative or zero. |
-| 23 | [Positive and Negative Using Start Loop](Start%20Loop.c) | Uses a loop to check positive and negative numbers. |
+| 23 | [Positive and Negative Using Start Loop](using%20start%20loop%20of%positive%20and%20negative.c) | Uses a loop to check positive and negative numbers. |
 | 24 | [Even or Odd](even%20odd.c) | Checks whether a number is even or odd. |
 | 25 | [Greatest of Two Numbers](greatest%20of%20two%20no.c) | Finds the greater number between two numbers. |
 | 26 | [Greatest Among Three Numbers](greatest%20among%20three%20no.c) | Finds the greatest among three numbers. |
