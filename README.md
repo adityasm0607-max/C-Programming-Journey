@@ -10,36 +10,36 @@ This repository contains 30 beginner-level C programs that I have practised whil
 
 | No. | Program Name | Description |
 |:---:|---|---|
-| 01 | [Hello World](Hello%20World.c) | Prints Hello World as the first C program. |
-| 02 | [Addition of Numbers](Addition.c) | Adds two numbers and displays the result. |
-| 03 | [Subtraction of Numbers](Subtraction.c) | Calculates the difference between two numbers. |
-| 04 | [Multiplication of Numbers](Multiplication.c) | Multiplies two numbers. |
-| 05 | [Division of Numbers](Division.c) | Divides two numbers and displays the result. |
-| 06 | [Quotient and Remainder](Quotient%20and%20Remainder.c) | Finds the quotient and remainder of a division. |
-| 07 | [Arithmetic Operations](All%20Operators.c) | Performs addition, subtraction, multiplication and division. |
+| 01 | [Hello World](helloworld.c) | Prints Hello World as the first C program. |
+| 02 | [Addition of Numbers](sum%20of%20numbers.c) | Adds two numbers and displays the result. |
+| 03 | [Subtraction of Numbers](subtraction%20of%20numbers.c) | Calculates the difference between two numbers. |
+| 04 | [Multiplication of Numbers](multiplication.c) | Multiplies two numbers. |
+| 05 | [Division of Numbers](division.c) | Divides two numbers and displays the result. |
+| 06 | [Quotient and Remainder](quotient%20and%20remainder.c) | Finds the quotient and remainder of a division. |
+| 07 | [Arithmetic Operations](+,-,*,/%20Operators.c) | Performs addition, subtraction, multiplication and division. |
 | 08 | [Swapping Values](Swapping.c) | Swaps the values of two variables. |
-| 09 | [Swapping Using Third Variable](Swapping%20Using%20Third%20Variable.c) | Swaps two values using a temporary variable. |
-| 10 | [Area and Perimeter of Rectangle](Area%20and%20Perimeter.c) | Calculates the area and perimeter of a rectangle. |
-| 11 | [Simple Interest](Simple%20Interest.c) | Calculates simple interest using principal, rate and time. |
-| 12 | [Compound Interest](Compound%20Interest.c) | Calculates compound interest. |
-| 13 | [Celsius to Fahrenheit](Celsius%20to%20Fahrenheit.c) | Converts Celsius temperature into Fahrenheit. |
-| 14 | [Fahrenheit to Celsius](Fahrenheit%20to%20Celsius.c) | Converts Fahrenheit temperature into Celsius. |
-| 15 | [Days into Years, Months and Days](Days%20Conversion.c) | Converts a given number of days into years, months and remaining days. |
-| 16 | [ASCII Value of Character](ASCII%20Value.c) | Displays the ASCII value of a character. |
-| 17 | [Uppercase to Lowercase](Uppercase%20to%20Lowercase.c) | Converts an uppercase character into lowercase. |
-| 18 | [Average of Three Numbers](Average.c) | Calculates the average of three numbers. |
-| 19 | [Integer to Float – First Method](Int%20to%20Float%201.c) | Demonstrates the first method of integer-to-float conversion. |
-| 20 | [Integer to Float – Implicit Conversion](Int%20to%20Float%202.c) | Demonstrates implicit type conversion from integer to float. |
-| 21 | [Finding Last Digit](Last%20Digit.c) | Extracts the last digit of a given number. |
-| 22 | [Positive, Negative or Zero](Positive%20Negative%20Zero.c) | Checks whether a number is positive, negative or zero. |
+| 09 | [Swapping Using Third Variable](swapping%20using%20third%20variable.c) | Swaps two values using a temporary variable. |
+| 10 | [Area and Perimeter of Rectangle](perimeter%20and%20area%20of%20rectangle.c) | Calculates the area and perimeter of a rectangle. |
+| 11 | [Simple Interest](simpleinterest.c) | Calculates simple interest using principal, rate and time. |
+| 12 | [Compound Interest](compound%20interest.c) | Calculates compound interest. |
+| 13 | [Celsius to Fahrenheit](celsius%20to%20fahrenheit.c) | Converts Celsius temperature into Fahrenheit. |
+| 14 | [Fahrenheit to Celsius](farhenheit%20to%20celsius.c) | Converts Fahrenheit temperature into Celsius. |
+| 15 | [Days into Years, Months and Days](days%20to%20week,months,years.c) | Converts a given number of days into years, months and remaining days. |
+| 16 | [ASCII Value of Character](ASCII%20value%20of%20char.c) | Displays the ASCII value of a character. |
+| 17 | [Uppercase to Lowercase](uppercase%20into%20lowercase.c) | Converts an uppercase character into lowercase. |
+| 18 | [Average of Three Numbers](average%20of%20three%20no.c) | Calculates the average of three numbers. |
+| 19 | [Integer to Float – First Method](int%20to%20float%201st%20method.c) | Demonstrates the first method of integer-to-float conversion. |
+| 20 | [Integer to Float – Implicit Conversion](int%20to%20float%202nd%20method.c) | Demonstrates implicit type conversion from integer to float. |
+| 21 | [Finding Last Digit](finding%20last%20digit.c) | Extracts the last digit of a given number. |
+| 22 | [Positive, Negative or Zero](positive%20negative%20zero.c) | Checks whether a number is positive, negative or zero. |
 | 23 | [Positive and Negative Using Start Loop](Start%20Loop.c) | Uses a loop to check positive and negative numbers. |
-| 24 | [Even or Odd](Even%20Odd.c) | Checks whether a number is even or odd. |
-| 25 | [Greatest of Two Numbers](Greatest%20of%20Two.c) | Finds the greater number between two numbers. |
-| 26 | [Greatest Among Three Numbers](Greatest%20of%20Three.c) | Finds the greatest among three numbers. |
-| 27 | [Smallest Among Three Numbers](Smallest%20of%20Three.c) | Finds the smallest among three numbers. |
-| 28 | [Leap Year](Leap%20Year.c) | Checks whether a given year is a leap year. |
-| 29 | [Vowel or Consonant](Vowel%20or%20Consonant.c) | Checks whether a character is a vowel or consonant. |
-| 30 | [Vowel or Consonant Using Switch](Vowel%20or%20Consonant%20Switch.c) | Uses a switch statement to identify vowels and consonants. |
+| 24 | [Even or Odd](even%20odd.c) | Checks whether a number is even or odd. |
+| 25 | [Greatest of Two Numbers](greatest%20of%20two%20no.c) | Finds the greater number between two numbers. |
+| 26 | [Greatest Among Three Numbers](greatest%20among%20three%20no.c) | Finds the greatest among three numbers. |
+| 27 | [Smallest Among Three Numbers](smallest%20of%20three%20numbers.c) | Finds the smallest among three numbers. |
+| 28 | [Leap Year](leap%20year.c) | Checks whether a given year is a leap year. |
+| 29 | [Vowel or Consonant](vowel%20and%20consonant.c) | Checks whether a character is a vowel or consonant. |
+| 30 | [Vowel or Consonant Using Switch](vowel%20and%20consonant%20using%20switch.c) | Uses a switch statement to identify vowels and consonants. |
 
 ## 🛠️ Technologies Used
 
